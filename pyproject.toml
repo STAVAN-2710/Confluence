@@ -1,0 +1,11 @@
+[project]
+name = "confluence-parser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.13"
+dependencies = [
+    "atlassian-python-api>=4.0.7",
+    "beautifulsoup4>=4.14.3",
+    "python-dotenv>=1.2.1",
+]

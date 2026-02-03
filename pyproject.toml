@@ -7,5 +7,6 @@ requires-python = ">=3.11.13"
 dependencies = [
     "atlassian-python-api>=4.0.7",
     "beautifulsoup4>=4.14.3",
+    "docxtpl>=0.16.7",
     "python-dotenv>=1.2.1",
 ]
